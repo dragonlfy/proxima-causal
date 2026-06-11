@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proxima-causal"
+version = "0.1.0"
+description = "Identification-aware causal query processing over multimodal clinical data (reference implementation)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "PROXIMA authors" }]
+keywords = [
+    "causal-inference", "proximal-inference", "negative-controls",
+    "identification", "query-processing", "multimodal", "clinical",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+plot = ["matplotlib>=3.5"]
+
+[tool.setuptools]
+packages = ["proxima"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
