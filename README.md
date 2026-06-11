@@ -238,20 +238,7 @@ The suite checks the typing rules, bridge unbiasedness at zero defect,
 completeness monotonicity, interval/breakdown-defect behaviour, and the
 end-to-end *answer-vs-refuse* decisions on the oracle.
 
-## Citation
 
-If you use this code, please cite the paper:
-
-```bibtex
-@inproceedings{proxima,
-  title     = {Modalities Are Proxies, Not Features: Identification-Aware
-               Causal Query Processing over Multimodal Clinical Data},
-  author    = {PROXIMA authors},
-  booktitle = {Proceedings of the IEEE International Conference on Data
-               Engineering (ICDE)},
-  year      = {2025}
-}
-```
 
 ## License
 
