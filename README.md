@@ -1,10 +1,6 @@
-# PROXIMA
+# Modalities Are Proxies, Not Features: Identification-Aware Causal Query Processing over Multimodal Clinical Data
 
 **Identification-aware causal query processing over multimodal clinical data.**
-
-Reference implementation accompanying the paper
-*"Modalities Are Proxies, Not Features: Identification-Aware Causal Query
-Processing over Multimodal Clinical Data."*
 
 > **Thesis.** In multimodal clinical records, an extra modality (a chest X-ray,
 > a note embedding, a waveform) is usually treated as just more *features* to
